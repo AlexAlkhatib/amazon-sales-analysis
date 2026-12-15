@@ -71,12 +71,19 @@ Réalisé dans un **cadre personnel d’apprentissage**, il met en pratique des 
 ## 📂 Structure du projet
 
 ```
-amazon_sales_analysis/
- ├── sales_data.xlsx                         # Dataset source
- ├── amazon_sales_analysis.py                # Script principal (ton code)
- ├── average_sales_by_category_and_status.xlsx
- ├── total_sales_by_ship_and_fulfil.xlsx
- └── README.md
+amazon-sales-analysis/
+├── LICENSE.md
+├── README.md
+├── amazon_sales_analytics.ipynb
+├── amazon_sales_analytics.pdf
+├── data/
+│   ├── average_sales_by_category_and_status.xlsx
+│   ├── sales_data.xlsx
+│   └── total_sales_by_ship_and_fulfil.xlsx
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
